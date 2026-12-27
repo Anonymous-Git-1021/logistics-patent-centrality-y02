@@ -1,0 +1,181 @@
+﻿community,rank,term,z,in_%,out_%
+1,1,express,38.5,25.4,4.5
+1,2,express delivery,26.4,12.7,2.4
+1,3,sending,26.0,19.9,6.0
+1,4,waybill,25.4,8.5,0.8
+1,5,terminal,24.6,30.5,12.6
+1,6,transportation,22.4,25.0,10.3
+1,7,client,20.6,11.9,3.5
+1,8,freight,20.1,10.6,2.9
+1,9,sent,19.5,14.1,4.9
+1,10,information express,19.5,4.9,0.4
+1,11,courier,18.6,6.4,1.2
+1,12,company,17.8,7.4,1.8
+1,13,platform,17.1,20.9,9.9
+1,14,user,17.1,26.8,13.9
+1,15,real,17.1,18.4,8.4
+2,1,warehouse,34.8,59.2,27.1
+2,2,robot,32.5,16.9,3.1
+2,3,shelf,30.8,18.8,4.6
+2,4,picking,28.3,12.7,2.3
+2,5,warehousing,27.4,22.8,8.0
+2,6,goods shelf,25.5,11.7,2.6
+2,7,shelves,25.5,11.1,2.3
+2,8,shuttle,23.8,6.8,0.5
+2,9,conveying,21.8,17.7,7.0
+2,10,sorting,20.9,20.3,9.0
+2,11,automatic,20.8,23.1,10.9
+2,12,storage,20.4,49.8,31.2
+2,13,goods,19.9,37.0,21.5
+2,14,goods shelves,19.7,7.1,1.6
+2,15,containers,18.9,6.4,1.4
+3,1,warehouse,38.9,74.5,26.3
+3,2,warehouse management,38.7,25.8,3.4
+3,3,management,31.8,61.2,23.9
+3,4,rfid,31.7,17.1,2.2
+3,5,warehousing,26.9,27.0,8.0
+3,6,tag,23.9,11.0,1.7
+3,7,management warehouse,23.7,8.8,0.9
+3,8,warehouse warehouse,23.1,13.1,2.8
+3,9,reader,23.0,9.2,1.2
+3,10,material,21.8,21.2,7.0
+3,11,materials,21.3,13.7,3.5
+3,12,label,20.5,9.8,2.0
+3,13,tags,19.7,6.5,0.8
+3,14,warehouse information,18.7,5.9,0.7
+3,15,warehoused,18.5,6.0,0.8
+4,1,delivery,42.7,71.8,34.1
+4,2,associated,38.6,22.1,4.3
+4,3,location,34.1,24.2,7.1
+4,4,provide,33.6,21.6,5.8
+4,5,shipping,30.3,12.4,2.1
+4,6,shipment,29.6,12.7,2.4
+4,7,item,28.6,15.6,4.2
+4,8,program,26.7,12.0,2.8
+4,9,items,25.8,14.1,4.2
+4,10,destination,24.9,14.4,4.6
+4,11,described,24.5,7.3,1.0
+4,12,receive,24.2,12.8,3.9
+4,13,package,23.9,13.3,4.3
+4,14,configured,23.6,13.2,4.4
+4,15,request,23.5,16.6,6.6
+5,1,inventory,36.8,32.4,5.8
+5,2,sales,33.4,17.6,1.5
+5,3,commodity,26.0,19.6,4.3
+5,4,purchase,25.8,14.0,2.1
+5,5,purchasing,25.7,10.4,0.9
+5,6,commodities,24.0,12.1,1.8
+5,7,supply,22.6,20.1,5.6
+5,8,quantity,22.4,16.6,4.1
+5,9,replenishment,22.3,7.8,0.6
+5,10,stock,21.9,12.2,2.3
+5,11,supplier,21.9,9.3,1.2
+5,12,supply chain,21.5,13.8,3.1
+5,13,commerce,21.1,11.3,2.2
+5,14,order,19.8,42.9,20.3
+5,15,management,18.1,49.9,26.4
+6,1,distribution,35.1,46.4,12.7
+6,2,algorithm,31.4,18.3,2.3
+6,3,path,27.4,19.5,3.8
+6,4,optimal,26.4,16.4,2.9
+6,5,optimization,26.4,15.7,2.6
+6,6,storage medium,25.2,26.4,7.7
+6,7,obtaining,25.0,31.5,10.4
+6,8,planning,24.8,16.1,3.2
+6,9,medium,24.5,29.9,9.9
+6,10,target,24.3,27.1,8.5
+6,11,determining,22.3,30.3,11.2
+6,12,path planning,21.3,7.0,0.5
+6,13,electronic equipment,20.6,12.0,2.5
+6,14,order,20.1,43.0,20.5
+6,15,distribution path,19.5,5.5,0.3
+7,1,lifting,39.1,27.3,2.5
+7,2,frame,35.4,26.6,3.4
+7,3,mechanism,35.2,32.5,5.4
+7,4,plate,35.0,25.4,3.1
+7,5,sides,28.6,18.5,2.5
+7,6,vertical,28.4,16.5,2.0
+7,7,rail,28.3,16.7,2.0
+7,8,stereoscopic,28.1,14.4,1.4
+7,9,stereoscopic warehouse,27.6,13.7,1.2
+7,10,structure,27.6,22.2,4.2
+7,11,shelf,27.2,25.0,5.4
+7,12,sliding,26.9,13.8,1.4
+7,13,supporting,26.3,16.2,2.3
+7,14,body,26.0,22.1,4.7
+7,15,motor,25.5,15.0,2.1
+8,1,unmanned,47.1,31.0,2.2
+8,2,vehicle,38.4,48.7,13.5
+8,3,aerial,38.0,21.9,0.5
+8,4,delivery,37.8,84.4,35.0
+8,5,unmanned aerial,35.2,19.5,0.4
+8,6,aerial vehicle,34.7,19.0,0.4
+8,7,autonomous,31.4,13.3,0.6
+8,8,delivery vehicle,26.0,11.5,1.4
+8,9,destination,23.8,18.1,4.8
+8,10,deliver,23.8,13.6,2.7
+8,11,vehicle delivery,23.8,8.0,0.6
+8,12,delivering,23.2,15.9,4.0
+8,13,flight,22.2,6.9,0.2
+8,14,delivery destination,22.0,9.0,1.3
+8,15,package,21.8,16.1,4.5
+9,1,sorting,55.8,71.3,7.5
+9,2,belt,45.4,37.0,2.1
+9,3,conveying,39.7,45.5,6.7
+9,4,conveying belt,32.5,18.2,0.7
+9,5,plate,29.3,24.8,3.6
+9,6,sorting efficiency,27.9,15.6,1.2
+9,7,automatic sorting,26.2,12.3,0.7
+9,8,sorting sorting,25.8,11.7,0.6
+9,9,rotating,25.4,13.4,1.2
+9,10,fixedly,25.3,15.5,1.8
+9,11,sorted,24.5,14.5,1.7
+9,12,rod,24.3,13.8,1.5
+9,13,motor,24.0,16.4,2.3
+9,14,sorting equipment,23.5,9.5,0.3
+9,15,end,23.3,31.4,8.7
+10,1,chain,50.6,60.3,5.6
+10,2,block chain,38.8,28.4,0.5
+10,3,block,38.0,29.7,2.0
+10,4,supply chain,36.4,31.7,3.0
+10,5,supply,31.9,35.5,5.8
+10,6,blockchain,31.1,17.8,0.4
+10,7,node,23.3,15.3,1.9
+10,8,contract,23.0,10.8,0.7
+10,9,traceability,20.7,8.6,0.5
+10,10,chain technology,18.3,6.4,0.1
+10,11,transaction,17.7,12.1,2.2
+10,12,nodes,16.9,8.9,1.3
+10,13,data,16.5,46.4,22.9
+10,14,chain network,15.8,4.6,0.2
+10,15,intelligent contract,15.5,5.5,0.1
+11,1,server,17.2,39.0,13.8
+11,2,terminal,17.1,40.9,15.0
+11,3,delivery service,16.7,11.6,1.6
+11,4,deliverer,14.0,6.8,0.7
+11,5,management server,13.8,10.3,1.9
+11,6,service,13.5,28.8,11.2
+11,7,terminal delivery,13.3,6.7,0.8
+11,8,transmitting,13.1,13.8,3.5
+11,9,information delivery,12.4,11.7,2.9
+11,10,user terminal,12.2,8.5,1.6
+11,11,delivery company,12.1,4.6,0.4
+11,12,transmits,12.1,10.7,2.6
+11,13,invoice,12.0,4.0,0.3
+11,14,deliverer terminal,12.0,3.5,0.2
+11,15,delivery,11.8,64.1,37.7
+12,1,underground,16.9,9.6,0.1
+12,2,pipeline,16.0,8.6,0.1
+12,3,building,14.5,15.6,1.6
+12,4,floor,14.1,10.5,0.7
+12,5,pipe,11.9,6.4,0.3
+12,6,residential,11.1,4.8,0.2
+12,7,elevator,11.0,8.0,0.7
+12,8,residential building,10.6,3.8,0.0
+12,9,gallery,9.8,3.2,0.0
+12,10,urban,9.5,5.4,0.4
+12,11,conveying efficiency,8.6,3.8,0.2
+12,12,city,8.2,6.1,0.8
+12,13,floors,8.1,3.2,0.2
+12,14,buildings,7.6,2.5,0.1
+12,15,subway,7.1,1.9,0.1

@@ -1,0 +1,16 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!*.py
+!figures/
+!figures/**
+!bridge_strength.csv
+!community_year_counts.csv
+!community_terms.csv
+!coupling_results.csv
+!robustness_final.csv
+!table2_communities.csv
+!topic_k.csv
+!topic_year_counts.csv
+!y02_by_topic.csv
